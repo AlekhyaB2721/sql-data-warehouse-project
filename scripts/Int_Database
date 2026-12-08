@@ -1,3 +1,12 @@
+/*
+===============================================================
+Create Databse DataWarehouse
+Checking if the DW database is existing if yes, we need to drop the database and recreate the database 
+along with the schemas - Bronze, Silver and Gold which servers for different purposes
+====================================================================
+
+*/
+
 IF exists( select 1 from sys.databse where Name ='DataWarehouse')
 begin 
 	Alter Database DataWarehouse SET SINGLE_USER with ROLLBACK IMMEDIATE;
